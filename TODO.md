@@ -1,0 +1,5 @@
+- [ ] Figure out how to read out the rbg-values of an JPG or PNG image as an array
+- [ ] Develop an efficient data structure to store cubical complexes 
+- [ ] Efficient rendering in main view: 
+  - Draw the image in the background: Is drawing every pixel as a rectangle in a SVG a good option?
+  - Draw the complex in the foreground: Figure out precise CSS alignment and substitute lines around a rectangle by the border of said rectangle. 

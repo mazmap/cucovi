@@ -1,0 +1,10 @@
+.navbarElement {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+.navbarElement:hover {
+    font-style: italic;
+    cursor: pointer;
+}
+
