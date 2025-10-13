@@ -37,13 +37,13 @@ export default function ResizableTwoColumns({children}) {
                 flex: "1",
                 display: "flex",
                 flexDirection: "column",
-                marginRight: "-2px",
+                marginRight: "-4px",
             }}>
                 {children[0]}
             </div>
             <div
                 style={{
-                    width: "6px",
+                    width: "8px",
                     cursor: "ew-resize",
                     display: "flex",
                     flexDirection: "row",
@@ -63,7 +63,7 @@ export default function ResizableTwoColumns({children}) {
                     width: sidebarWidth,
                     display: "flex",
                     flexDirection: "column",
-                    marginLeft: "-2px",
+                    marginLeft: "-4px",
                     position: "relative",
                 }}
             >

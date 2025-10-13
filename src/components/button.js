@@ -1,4 +1,8 @@
-import {useRef, useState} from "react";
+"use client"
+
+import {useState} from "react";
+
+import styles from "./button.module.css"
 
 export default function Button({ children, onClick }){
     const [isHovering,setHovering] = useState(false);
@@ -11,13 +15,13 @@ export default function Button({ children, onClick }){
     };
 
     return (
-        <span
+        <div
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
             onClick={onClick}
-            style={(isHovering) ? {cursor: "pointer"} : {}}
+            className={styles.button}
         >
             [<span style={(isHovering) ? {fontStyle: "italic"} : {}}>{children}</span>]
-        </span>
+        </div>
     );
 }

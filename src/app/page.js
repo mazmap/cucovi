@@ -1,15 +1,24 @@
+"use client"
+
 import Image from "next/image";
 import styles from "./page.module.css";
 import NavbarSeparator from "@/components/navbar-separator";
 import NavbarElement from "@/components/navbar-element";
 import ResizableSidebar from "@/components/resizable-sidebar";
 import ResizableTwoColumns from "@/components/resizable-two-columns";
+import Button from "@/components/button";
+import ImageRGBExtractor from "@/components/rgb-image-extractor";
+import {useRef} from "react";
+import decodeImage from "@/lib/decode-image";
+import SplitView from "@/components/SplitView";
 
 export default function Home() {
+
   return <div style={{
       display: "flex",
       flexDirection: "column",
       flex: "1",
+      backgroundColor: "#F9F8F5",
   }}>
       <div style={{
           display: "flex",
@@ -33,29 +42,6 @@ export default function Home() {
               <span>CUCOVI</span>
           </div>
       </div>
-      <div style={{
-          display: "flex",
-          flexDirection: "column",
-          flex: "1",
-      }}>
-          {/* MAIN */}
-          <ResizableTwoColumns>
-              <div style={{
-                  backgroundColor: "#fff",
-                  flex: "1",
-              }}>
-                  {/*  MAIN VIEW  */}
-                  MAIN VIEW
-              </div>
-              <div style={{
-                  backgroundColor: "#F9F8F5",
-                  flex: "1",
-                  padding: "10px",
-              }}>
-                  {/*  SIDEBAR  */}
-                  <u>SIDEBAR</u>
-              </div>
-          </ResizableTwoColumns>
-      </div>
+      <SplitView/>
   </div>;
 }

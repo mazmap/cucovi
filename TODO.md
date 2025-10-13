@@ -1,5 +1,7 @@
 - [ ] Figure out how to read out the rbg-values of an JPG or PNG image as an array
 - [ ] Develop an efficient data structure to store cubical complexes 
+  - Should be easy to change the (partial) order used to construct the initial complex
 - [ ] Efficient rendering in main view: 
   - Draw the image in the background: Is drawing every pixel as a rectangle in a SVG a good option?
   - Draw the complex in the foreground: Figure out precise CSS alignment and substitute lines around a rectangle by the border of said rectangle. 
+  - Is it possible to "define" a color in an SVG and reuse it? Is this more efficient than just setting the color for each element separately?
